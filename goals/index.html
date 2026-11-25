@@ -11,7 +11,7 @@
 var opensdg = {
 
   // A base URL for asynchronous calls to SDG data.
-  remoteDataBaseUrl: 'https://test-abas.github.io/data/en',
+  remoteDataBaseUrl: 'https://suriname-nrp.github.io/SDG-Data/en',
 
   chartConfigAlterations: [],
   // A hook which can be used to modify the configuration for Chart.js.
@@ -119,7 +119,7 @@ var translations = {
         ================================================== -->
 
         
-    <title>Sections - Indicators For The Antigua and Barbuda Agenda for SIDS (ABAS)</title>
+    <title>Goals - Indicators For The Sustainable Development Goals</title>
 
 
 
@@ -142,7 +142,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/ABAS-Site/assets/css/style.css?v=20261125090019">
+        <link rel="stylesheet" href="/ABAS-Site/assets/css/style.css?v=20261125091659">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -192,7 +192,7 @@ layout-goals
     <div class="container">
         <nav class="navbar navbar-expand-lg navbar-light flex-wrap align-items-start">
             <a class="navbar-brand" href="/ABAS-Site/" id="home" aria-label="Go to homepage" title="Go to homepage">
-    <img src="/ABAS-Site/assets/img/SDG_logo.png" alt="The Antigua and Barbuda Agenda for SIDS (ABAS) - 17 Goals to Transform our World" />
+    <img src="/ABAS-Site/assets/img/SDG_logo.png" alt="Sustainable Development Goals - 17 Goals to Transform our World" />
 </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Show navigation menu">
                 <span class="navbar-toggler-icon"></span>
@@ -202,7 +202,7 @@ layout-goals
                     <ul class="navbar-nav" id="menu"><li class="nav-item ">
     <a class="nav-link" href="/ABAS-Site/">Home</a>
 </li><li class="nav-item active">
-    <a class="nav-link" href="/ABAS-Site/goals">Sections</a>
+    <a class="nav-link" href="/ABAS-Site/goals">Goals</a>
 </li><li class="nav-item ">
     <a class="nav-link" href="/ABAS-Site/reporting-status">Reporting Status</a>
 </li><li class="nav-item ">
@@ -248,7 +248,7 @@ data-event-label="high"
         <li class="breadcrumb-item" >
             <a href="/ABAS-Site/">Home</a>
         </li>
-        <li class="breadcrumb-item active">Sections</li>
+        <li class="breadcrumb-item active">Goals</li>
     </ol>
 </nav>
 </div>
@@ -256,13 +256,13 @@ data-event-label="high"
 
     <h1>
   
-    Sections
+    Goals
   
 </h1>
 
 
 <div class="goals-page-description">
-  <p>Select each section for indicator data.</p>
+  <p>Select each goal for indicator data.</p>
 
 </div>
 
@@ -272,48 +272,112 @@ data-event-label="high"
         <div class="row g-2">
             
             <div class="col-4 col-md-2 goal-tile">
-                <a href="/ABAS-Site/ABAS1/">
-                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/ABAS1.png" id="goal-ABAS1" alt="SIDS’ economies are robust, diversified, and adaptable - Section ABAS1" class="goal-icon-image goal-icon-image-png" />
+                <a href="/ABAS-Site/1/">
+                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/1.png" id="goal-1" alt="No poverty - Goal 1" class="goal-icon-image goal-icon-image-png" />
                 </a>
             </div>
             
             <div class="col-4 col-md-2 goal-tile">
-                <a href="/ABAS-Site/ABAS2/">
-                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/ABAS2.png" id="goal-ABAS2" alt="SIDS promote social equity and inclusion - Section ABAS2" class="goal-icon-image goal-icon-image-png" />
+                <a href="/ABAS-Site/2/">
+                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/2.png" id="goal-2" alt="Zero hunger - Goal 2" class="goal-icon-image goal-icon-image-png" />
                 </a>
             </div>
             
             <div class="col-4 col-md-2 goal-tile">
-                <a href="/ABAS-Site/ABAS3/">
-                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/ABAS3.png" id="goal-ABAS3" alt="SIDS are on the path to environmental sustainability - Section ABAS3" class="goal-icon-image goal-icon-image-png" />
+                <a href="/ABAS-Site/3/">
+                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/3.png" id="goal-3" alt="Good health and well-being - Goal 3" class="goal-icon-image goal-icon-image-png" />
                 </a>
             </div>
             
             <div class="col-4 col-md-2 goal-tile">
-                <a href="/ABAS-Site/ABAS4/">
-                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/ABAS4.png" id="goal-ABAS4" alt="SIDS are able to withstand shocks and enhance resilience - Section ABAS4" class="goal-icon-image goal-icon-image-png" />
+                <a href="/ABAS-Site/4/">
+                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/4.png" id="goal-4" alt="Quality education - Goal 4" class="goal-icon-image goal-icon-image-png" />
                 </a>
             </div>
             
             <div class="col-4 col-md-2 goal-tile">
-                <a href="/ABAS-Site/ABAS5/">
-                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/ABAS5.png" id="goal-ABAS5" alt="SIDS’ policymaking leverages robust data, science, innovation and technology - Section ABAS5" class="goal-icon-image goal-icon-image-png" />
+                <a href="/ABAS-Site/5/">
+                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/5.png" id="goal-5" alt="Gender equality - Goal 5" class="goal-icon-image goal-icon-image-png" />
                 </a>
             </div>
             
             <div class="col-4 col-md-2 goal-tile">
-                <a href="/ABAS-Site/ABAS6/">
-                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/ABAS6.png" id="goal-ABAS6" alt="SIDS are supported by a reinvigorated global partnership for development - Section ABAS6" class="goal-icon-image goal-icon-image-png" />
+                <a href="/ABAS-Site/6/">
+                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/6.png" id="goal-6" alt="Clean water and sanitation - Goal 6" class="goal-icon-image goal-icon-image-png" />
                 </a>
             </div>
             
             <div class="col-4 col-md-2 goal-tile">
-                <a href="/ABAS-Site/ABAS7/">
-                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/ABAS7.png" id="goal-ABAS7" alt="The international financial architecture addresses the unique development circumstances of SIDS - Section ABAS7" class="goal-icon-image goal-icon-image-png" />
+                <a href="/ABAS-Site/7/">
+                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/7.png" id="goal-7" alt="Affordable and clean energy - Goal 7" class="goal-icon-image goal-icon-image-png" />
+                </a>
+            </div>
+            
+            <div class="col-4 col-md-2 goal-tile">
+                <a href="/ABAS-Site/8/">
+                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/8.png" id="goal-8" alt="Decent work and economic growth - Goal 8" class="goal-icon-image goal-icon-image-png" />
+                </a>
+            </div>
+            
+            <div class="col-4 col-md-2 goal-tile">
+                <a href="/ABAS-Site/9/">
+                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/9.png" id="goal-9" alt="Industry, innovation and infrastructure - Goal 9" class="goal-icon-image goal-icon-image-png" />
+                </a>
+            </div>
+            
+            <div class="col-4 col-md-2 goal-tile">
+                <a href="/ABAS-Site/10/">
+                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/10.png" id="goal-10" alt="Reduced inequalities - Goal 10" class="goal-icon-image goal-icon-image-png" />
+                </a>
+            </div>
+            
+            <div class="col-4 col-md-2 goal-tile">
+                <a href="/ABAS-Site/11/">
+                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/11.png" id="goal-11" alt="Sustainable cities and communities - Goal 11" class="goal-icon-image goal-icon-image-png" />
+                </a>
+            </div>
+            
+            <div class="col-4 col-md-2 goal-tile">
+                <a href="/ABAS-Site/12/">
+                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/12.png" id="goal-12" alt="Responsible consumption and production - Goal 12" class="goal-icon-image goal-icon-image-png" />
+                </a>
+            </div>
+            
+            <div class="col-4 col-md-2 goal-tile">
+                <a href="/ABAS-Site/13/">
+                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/13.png" id="goal-13" alt="Climate action - Goal 13" class="goal-icon-image goal-icon-image-png" />
+                </a>
+            </div>
+            
+            <div class="col-4 col-md-2 goal-tile">
+                <a href="/ABAS-Site/14/">
+                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/14.png" id="goal-14" alt="Life below water - Goal 14" class="goal-icon-image goal-icon-image-png" />
+                </a>
+            </div>
+            
+            <div class="col-4 col-md-2 goal-tile">
+                <a href="/ABAS-Site/15/">
+                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/15.png" id="goal-15" alt="Life on land - Goal 15" class="goal-icon-image goal-icon-image-png" />
+                </a>
+            </div>
+            
+            <div class="col-4 col-md-2 goal-tile">
+                <a href="/ABAS-Site/16/">
+                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/16.png" id="goal-16" alt="Peace, justice and strong institutions - Goal 16" class="goal-icon-image goal-icon-image-png" />
+                </a>
+            </div>
+            
+            <div class="col-4 col-md-2 goal-tile">
+                <a href="/ABAS-Site/17/">
+                    <img src="/ABAS-Site/assets/img/abas-goal-icons/en/17.png" id="goal-17" alt="Partnerships for the goals - Goal 17" class="goal-icon-image goal-icon-image-png" />
                 </a>
             </div>
             
             
+            
+            <div class="col-4 col-md-2 goal-tile global-goals-extra-icon">
+                <img src="/ABAS-Site/assets/img/abas-goal-icons/en/18.png" id="goal-18" alt="The Global Goals for Sustainable Development" class="goal-icon-image goal-icon-image-png" />
+            </div>
             
         </div>
     </div>
@@ -385,12 +449,12 @@ data-event-label="high"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/ABAS-Site/assets/js/sdg.js?v=20261125090019'></script>
+<script src='/ABAS-Site/assets/js/sdg.js?v=20261125091659'></script>
 
 
     
     
-    <script src="/ABAS-Site/assets/js/custom.js?v=20261125090019"></script><script>
+    <script src="/ABAS-Site/assets/js/custom.js?v=20261125091659"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>
